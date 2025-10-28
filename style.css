@@ -1,0 +1,114 @@
+.pic{
+    height: 200px;
+    width: 460px;
+}
+.first{
+    color: rgb(93, 90, 90);
+    margin-left: 23%;
+    margin-top: -13%;
+    font-size: 13px;
+  
+}
+button{
+    background-color: red;
+    width: 15%;
+    height: 25px;
+    border-color: red;
+}
+.second{
+    background-color: black;
+    width: 18%;
+    height: 300%;
+    margin-left: 52%;
+    margin-top: -37.2%;
+    padding: 10px;
+    color: white;
+    font-size: 13px;
+}
+li{
+    display: inline;
+    margin-left: 2%;
+}
+ul{
+    margin-top: -42%;
+    margin-left: 42%;
+    font-size: 11px;
+    color: rgb(178, 171, 171);
+}
+.esha{
+    margin-top: -8%;
+}
+.me{
+   margin-top: 42%;
+   width: 6%;
+}
+.winter{
+    margin-left: 20%;
+}
+.you{
+    margin-top: -8%;
+    margin-left: 7%;
+    color: red;
+}
+.them{
+    margin-left: 7%;
+    margin-top: -2%;
+    font-size: 12px;
+}
+.for{
+    margin-top: -1%;
+    margin-left: 7%;
+    color: rgb(146, 140, 140);
+    font-size: 8px;
+}
+.top{
+   width: 6%;
+   margin-left: 24%;
+   margin-top: -30%;
+   
+}
+.your{
+  margin-top: -8%;
+    margin-left: 31%;
+    color: red;  
+}
+.their{
+   margin-left: 31%;
+    margin-top: -2%;
+    font-size: 12px; 
+}
+.fore{
+   margin-top: -1%;
+    margin-left: 31%;
+    color: rgb(146, 140, 140);
+    font-size: 8px; 
+}
+.weee{
+    margin-top: -3%;
+    margin-left: -1%;
+}
+.ata{
+    width: 6%;
+    margin-left: 52%;
+    margin-top: -15%;
+}
+.youre{
+    margin-left: 59%;
+    margin-top: -8%;
+    color: red;
+}
+.forever{
+    margin-top: -1%;
+    margin-left: 59%;
+    color: rgb(146, 140, 140);
+    font-size: 8px; 
+}
+.hidy{
+    margin-left: 59%;
+    margin-top: -2%;
+ 
+}
+.final{
+    margin-top: -3%;
+    
+}
